@@ -57,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0054-spiral-matrix/) | Medium |
+| [0056-merge-intervals](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0056-merge-intervals/) | Medium |
 | [0066-plus-one](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0066-plus-one/) | Easy |
 | [0118-pascals-triangle](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0119-pascals-triangle-ii/) | Easy |
@@ -130,6 +131,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0049-group-anagrams/) | Medium |
+| [0056-merge-intervals](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0056-merge-intervals/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -202,4 +204,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/staticvoidmainmaui/Leetcode-Ascencion/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
