@@ -2,22 +2,27 @@ class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         vector<vector<string>> result;
-        
-        unordered_map<string,vector<string>> hashmap;
-        string key="";
-        for(auto a : strs){
-            key = a ;
-            sort(key.begin(), key.end());
-            hashmap[key].push_back(a);
-        }
 
-        for(auto element : hashmap){
-            result.push_back(element.second);
+        unordered_map<string,vector<string>> m;
+
+        for(auto x : strs) {
+            string sortedKey=x;
+            sort(sortedKey.begin(), sortedKey.end());
+            m[sortedKey].push_back(x); //{string, vector.pushback(string)} for {string, char} , its m[string] += char
         }
-        // for(auto [key,group] : hashmap){
-        //     result.push_back(group));
-        // }
+    
+        for(auto &x : m){
+            result.push_back(move(x.second));
+        } 
         return result;
 
     }
 };
+
+// for(int i=0; i< strs.length()){
+//             int len= strs[i].length();
+//             for(int j=0; j<len; i++){
+//                   if ()
+//             }
+          
+//         } 
